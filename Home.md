@@ -6,12 +6,13 @@ In this ICP I learned many things such as Google Colab, Python (Pandas &  Nmap),
 
 
 **2.Screenshot of the GitHub repository**
-<img width="1244" alt="Screen Shot 2021-01-25 at 9 55 37 PM" src="https://user-images.githubusercontent.com/71454477/105802273-6a4f1980-5f60-11eb-9b08-5aa13d976b75.png">
+<img width="1244" alt="Screen Shot 2021-01-25 at 10 03 29 PM" src="https://user-images.githubusercontent.com/71454477/105802494-ea757f00-5f60-11eb-92d9-db747ebf1122.png">
 
 
 ****3.Screenshots of code and Data analysis tasks****
 
-<img width="1244" alt="Screen Shot 2021-01-25 at 10 03 29 PM" src="https://user-images.githubusercontent.com/71454477/105802494-ea757f00-5f60-11eb-92d9-db747ebf1122.png">
+<img width="1244" alt="Screen Shot 2021-01-25 at 9 55 37 PM" src="https://user-images.githubusercontent.com/71454477/105802273-6a4f1980-5f60-11eb-9b08-5aa13d976b75.png">
+
 <img width="1244" alt="Screen Shot 2021-01-25 at 9 56 10 PM" src="https://user-images.githubusercontent.com/71454477/105802496-eba6ac00-5f60-11eb-9027-c7d002e0fe83.png">
 <img width="1244" alt="Screen Shot 2021-01-25 at 9 55 56 PM" src="https://user-images.githubusercontent.com/71454477/105802500-ecd7d900-5f60-11eb-81d8-c2c24bba0a6e.png">
 
