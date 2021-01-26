@@ -7,9 +7,11 @@ In this ICP I learned many things such as Google Colab, Python (Pandas &  Nmap),
 
 **2.Screenshot of the GitHub repository **
 ![Github](https://drive.google.com/file/d/1a6P0PVQzrebCeD-QLoislh579a9NQrFW/view?usp=sharing)
-![](file:///Users/yousef/Desktop/Screen%20Shot%202021-01-25%20at%209.55.37%20PM.png)
 
-****3.Screen shots of code and Data analysis tasks****
+<img width="1244" alt="Screen Shot 2021-01-25 at 9 55 37 PM" src="https://user-images.githubusercontent.com/71454477/105802039-0c223680-5f60-11eb-9066-10e2801967b9.png">
+
+
+****3.Screenshots of code and Data analysis tasks****
 
 ![code1](https://drive.google.com/file/d/1C0JpPTXohYtRKX1Gg_91oPz1oW0Cc3sL/view?usp=sharing)
 ![code2](https://drive.google.com/file/d/103vR8KbrgbrXZ7GN5mQKQP7th5dqxMYO/view?usp=sharing)
