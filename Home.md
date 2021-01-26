@@ -2,12 +2,12 @@ Welcome to the KDM_ICP wiki!
 
 **1. What you learned in the ICP **
 
-In this ICP I learned many things such as Google Colab, Python (Pandas &  Nmap), and Jupyter too. This is my first data analysis practice since I started my masters program last fall. I am not perfect on python but I read and learned a lot to do this ICP.
+In this ICP I learned many things such as Google Colab, Python (Pandas &  Nmap), and Jupyter too. This is my first data analysis practice since I started my master's program last fall. I am not perfect on python but I read and learned a lot to do this ICP.
 
 
 **2.Screenshot of the GitHub repository **
 ![Github](https://drive.google.com/file/d/1a6P0PVQzrebCeD-QLoislh579a9NQrFW/view?usp=sharing)
-![](https://pasteboard.co/JLnliUf.png)
+![](file:///Users/yousef/Desktop/Screen%20Shot%202021-01-25%20at%209.55.37%20PM.png)
 
 ****3.Screen shots of code and Data analysis tasks****
 
