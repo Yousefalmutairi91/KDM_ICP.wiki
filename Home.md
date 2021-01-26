@@ -5,7 +5,7 @@ Welcome to the KDM_ICP wiki!
 In this ICP I learned many things such as Google Colab, Python (Pandas &  Nmap), and Jupyter too. This is my first data analysis practice since I started my master's program last fall. I am not perfect on python but I read and learned a lot to do this ICP.
 
 
-**2.Screenshot of the GitHub repository **
+**2.Screenshot of the GitHub repository**
 ![](<img width="1244" alt="Screen Shot 2021-01-25 at 9 55 37 PM" src="https://user-images.githubusercontent.com/71454477/105802273-6a4f1980-5f60-11eb-9b08-5aa13d976b75.png">)
 
 
@@ -16,7 +16,7 @@ In this ICP I learned many things such as Google Colab, Python (Pandas &  Nmap),
 ![code3](https://drive.google.com/file/d/1rHr5L-5TH7rGTR9gzQsfC52KYMGA6KGM/view?usp=sharing)
 
 
-**4.ICP description what was the task you were performing. **
+**4.ICP description what was the task you were performing.**
 I opened an account on Goodle Colab and Github to analysis the data. I tried to performe three type of analysis as shown on the screen shot above. 
 
 **5.Challenges that you faced.**
